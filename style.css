@@ -1,0 +1,122 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(242, 227, 167);
+}
+.container {
+    border: 5px solid black;
+    margin: 40px auto;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 30px;
+    width: 350px;
+    background-color: rgba(234, 123, blue, alpha);
+    text-align: center;
+    justify-content: center;
+}
+
+.container img {
+    width: 350px;
+    height: 250px;
+    object-fit: fill;
+}
+
+h1 {
+    color: blue;
+    margin: 10px 0 5px;
+    font-size: 25px;
+} 
+
+h4 {
+    color: chocolate;
+    margin: 0px 0 5px;
+    font-size: 15px;
+}
+
+.about {
+    color:blueviolet;
+    font-size: 13px;
+    margin-bottom: 15px;
+    line-height: 2;
+}
+
+h3 {
+    color: teal;
+    margin: 5px 0 5px;
+    font-size: 20px;
+}
+
+.skills {
+    padding: 0;
+    list-style-type: none;
+    margin-bottom: 15px;
+}
+
+.skills li {
+    display: inline-block;
+    background-color: aquamarine;
+    padding: 5px 10px;
+    margin: 5px;
+    color:blueviolet;
+    border-radius: 17px;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background-color: darkorange;   
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.5s background-color 0.3s;
+}
+button:hover {
+    background-color: blue;
+    transform: scale(1.1); /*when you hover on button the button will be enlarged*/
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+
+h3 {
+    font-size: x-large;
+    color: rgb(64, 8, 2);
+}
+
+.color {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid black;
+    margin: 40px auto;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 30px;
+    width: 350px;
+    background-color: rgba(234, 123, blue, alpha);
+    text-align: center;
+    justify-content: center;
+}
+
+.count {
+    background-color: chartreuse;
+    width: 400px;
+    height: 300px;
+}
+
+.count button {
+    background-color: brown;
+    color: white;
+}
+
+.count button:hover {
+    background-color: blueviolet;
+}
